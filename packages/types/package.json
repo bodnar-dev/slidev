@@ -28,11 +28,11 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@antfu/utils": "^0.7.8",
+    "@antfu/utils": "^0.7.10",
     "@vitejs/plugin-vue": "^5.0.5",
     "@vitejs/plugin-vue-jsx": "^4.0.0",
-    "katex": "^0.16.10",
-    "mermaid": "^10.9.1",
+    "katex": "^0.16.21",
+    "mermaid": "^10.9.3",
     "monaco-editor": "^0.50.0",
     "shiki": "^1.9.1",
     "unocss": "^0.61.0",
