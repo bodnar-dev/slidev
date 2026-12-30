@@ -3,3 +3,4 @@ packages:
   - demo/*
   - cypress/fixtures/*
   - docs
+trustLockfile: true
